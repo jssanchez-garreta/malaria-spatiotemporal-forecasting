@@ -1,4 +1,4 @@
-# Multi-regional malaria incidence forecasting in sub-Saharan Africa: A 25-year eco-climatic benchmark using interpretable and uncertainty-aware machine learning
+# Interpretable and uncertainty-aware malaria incidence forecasting in sub-Saharan Africa: A 25-year multi-regional eco-climatic benchmark
 
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.12774578-blue.svg)](https://doi.org/10.5281/zenodo.12774578)
 
@@ -68,9 +68,9 @@ If you use this dataset or codebase, please cite our study:
 
 ```bibtex
 @article{sanchez2026malaria,
-  title={Multi-regional malaria incidence forecasting in sub-Saharan Africa: A 25-year eco-climatic benchmark using interpretable and uncertainty-aware machine learning},
+  title={Interpretable and uncertainty-aware malaria incidence forecasting in sub-Saharan Africa: A 25-year multi-regional eco-climatic benchmark},
   author={Sánchez, J.S., Sánchez-Marqués, R.},
-  journal={Acta Tropica},
+  journal={TBA},
   year={2026}
 }
 ```
