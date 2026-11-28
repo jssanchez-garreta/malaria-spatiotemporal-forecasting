@@ -5,7 +5,7 @@ This directory contains the frozen harmonized panel dataset, the master spatial 
 ## Cached Reproducibility Artifacts
 - **`final_dataset.csv`**: Harmonized spatio-temporal panel (`8,500` rows: `340` `admin1` regions × `25` years) combining Malaria Atlas Project (MAP) clinical incidence with NASA POWER (`AG` community, $0.5^\circ \times 0.625^\circ$ grid) meteorological variables.
 - **`region_crosswalk.csv`**: Master spatial provenance table mapping immutable region IDs (`REG_001`–`REG_340`), countries, MAP `admin1` labels, composite keys (`country_region_key`), and macro-ecological regime assignments (`Arid/Sahelian`, `Transitional/Highland`, `Tropical/Humid`).
-- - **`regions_coordinates.csv`**: Cached OpenStreetMap Nominatim geocoding lookup storing the reference centroid latitude and longitude coordinates for all `340` `admin1` administrative units.
+- **`regions_coordinates.csv`**: Cached OpenStreetMap Nominatim geocoding lookup storing the reference centroid latitude and longitude coordinates for all `340` `admin1` administrative units.
 - **`climate_data.csv`**: Cached annual meteorological time series (`temperature`, `precipitation`, `humidity`) retrieved from the NASA POWER Agroclimatology (`AG`) archive across all `340` centroids (`2000–2024`).
 
 ## Scripts
