@@ -1,0 +1,341 @@
+country,region,country_region,lat,lon
+Angola,Bengo,Angola | Bengo,-8.3196672,13.8656195
+Angola,Benguela,Angola | Benguela,-12.5790048,13.4037117
+Angola,Bie,Angola | Bie,-12.2630485,17.4967812
+Angola,Cabinda,Angola | Cabinda,-5.056395,12.3211749
+Angola,Cunene,Angola | Cunene,-16.5568536,15.7867319
+Angola,Huambo,Angola | Huambo,-12.7772455,15.7346713
+Angola,Huila,Angola | Huila,-14.6957808,15.0976293
+Angola,Kuando Kubango,Angola | Kuando Kubango,-16.0457694,19.5621532
+Angola,Kwanza Norte,Angola | Kwanza Norte,-9.0296752,15.0926324
+Angola,Kwanza Sul,Angola | Kwanza Sul,-10.7707527,15.0975712
+Angola,Luanda,Angola | Luanda,-8.8272699,13.2439512
+Angola,Lunda Norte,Angola | Lunda Norte,-8.5088253,19.7538618
+Angola,Lunda Sul,Angola | Lunda Sul,-10.1473779,20.9907756
+Angola,Malanje,Angola | Malanje,-9.535332,16.9364293
+Angola,Moxico,Angola | Moxico,-12.7287195,21.2737637
+Angola,Namibe,Angola | Namibe,-15.2669341,12.7064561
+Angola,Uige,Angola | Uige,-6.9516802,15.4799164
+Angola,Zaire,Angola | Zaire,-6.6925131,13.5293029
+Benin,Alibori,Benin | Alibori,11.4649482,2.7938798
+Benin,Atacora,Benin | Atacora,10.7160515,1.5331527
+Benin,Atlantique,Benin | Atlantique,6.540829,2.223095
+Benin,Borgou,Benin | Borgou,9.7097453,2.7422648
+Benin,Collines,Benin | Collines,8.1085479,2.1853101
+Benin,Couffo,Benin | Couffo,7.1312662,1.7567394
+Benin,Donga,Benin | Donga,9.2679806,1.7170684
+Benin,Littoral,Benin | Littoral,6.3663195,2.4170608
+Benin,Mono,Benin | Mono,6.457624,1.867408
+Benin,Oueme,Benin | Oueme,6.6013531,2.550566
+Benin,Plateau,Benin | Plateau,7.1002602,2.6409144
+Benin,Zou,Benin | Zou,7.2834335,2.1227604
+Burkina Faso,Boucle du Mouhoun,Burkina Faso | Boucle du Mouhoun,12.4777805,-3.5879571
+Burkina Faso,Cascades,Burkina Faso | Cascades,10.3071813,-4.4351893
+Burkina Faso,Centre,Burkina Faso | Centre,12.36732,-1.5430869
+Burkina Faso,Centre-Est,Burkina Faso | Centre-Est,11.734933,-0.2921056
+Burkina Faso,Centre-Nord,Burkina Faso | Centre-Nord,13.23871,-1.0349832
+Burkina Faso,Centre-Ouest,Burkina Faso | Centre-Ouest,11.9067933,-2.3044801
+Burkina Faso,Centre-Sud,Burkina Faso | Centre-Sud,11.5833646,-1.0556301
+Burkina Faso,Est,Burkina Faso | Est,12.255555,1.0095764
+Burkina Faso,Hauts-Bassins,Burkina Faso | Hauts-Bassins,11.3890275,-4.041365
+Burkina Faso,Nord,Burkina Faso | Nord,13.45911,-2.2496367
+Burkina Faso,Plateau Central,Burkina Faso | Plateau Central,12.40414,-0.886416
+Burkina Faso,Sahel,Burkina Faso | Sahel,14.0279165,-0.7717776
+Burkina Faso,Sud-Ouest,Burkina Faso | Sud-Ouest,10.3869208,-3.2831886
+Cameroon,Adamaoua,Cameroon | Adamaoua,6.8496708,13.2163222
+Cameroon,Centre,Cameroon | Centre,4.686267,11.9414512
+Cameroon,Est,Cameroon | Est,3.9894393,14.178373
+Cameroon,Extreme Nord,Cameroon | Extreme Nord,10.6377186,14.2738156
+Cameroon,Littoral,Cameroon | Littoral,4.203033,10.0563057
+Cameroon,Nord,Cameroon | Nord,8.7712794,13.7803627
+Cameroon,North West,Cameroon | North West,5.9522187,10.1673248
+Cameroon,Ouest,Cameroon | Ouest,5.5211184,10.6528684
+Cameroon,South West,Cameroon | South West,4.2180273,9.1733628
+Cameroon,Sud,Cameroon | Sud,2.7312374,11.6254622
+Chad,Barh el Ghazel,Chad | Barh el Ghazel,13.3954435,16.0129166
+Chad,Batha,Chad | Batha,13.8367731,18.9649806
+Chad,Borkou,Chad | Borkou,17.2658129,18.3695288
+Chad,Chari-Baguirmi,Chad | Chari-Baguirmi,11.3345348,16.2884311
+Chad,Ennedi Est,Chad | Ennedi Est,17.6219737,23.3133676
+Chad,Ennedi Ouest,Chad | Ennedi Ouest,18.1636803,21.5082709
+Chad,Guera,Chad | Guera,11.6753817,18.4910031
+Chad,Hadjer-Lamis,Chad | Hadjer-Lamis,12.6903906,16.3352648
+Chad,Kanem,Chad | Kanem,15.2264398,15.3151191
+Chad,Lac,Chad | Lac,13.5820827,14.3788329
+Chad,Logone Occidental,Chad | Logone Occidental,8.7795637,15.9126749
+Chad,Logone Oriental,Chad | Logone Oriental,8.2047152,16.470181
+Chad,Mandoul,Chad | Mandoul,8.72751,17.5841771
+Chad,Mayo-Kebbi Est,Chad | Mayo-Kebbi Est,10.126618,15.818345
+Chad,Mayo-Kebbi Ouest,Chad | Mayo-Kebbi Ouest,9.2640383,14.7151598
+Chad,Moyen-Chari,Chad | Moyen-Chari,9.4407768,18.8160927
+Chad,Ouaddai,Chad | Ouaddai,13.4613569,21.288445
+Chad,Salamat,Chad | Salamat,10.7575596,20.6934116
+Chad,Sila,Chad | Sila,12.11786,21.4458848
+Chad,Tandjile,Chad | Tandjile,9.5713051,16.5294956
+Chad,Tibesti,Chad | Tibesti,21.2438074,17.7531767
+Chad,Ville de N'Djamena,Chad | Ville de N'Djamena,12.105344,15.0447181
+Chad,Wadi Fira,Chad | Wadi Fira,15.0191449,21.467319
+Côte d'Ivoire,Abidjan,Côte d'Ivoire | Abidjan,5.320357,-4.016107
+Côte d'Ivoire,Bas-Sassandra,Côte d'Ivoire | Bas-Sassandra,5.3523063,-6.6766897
+Côte d'Ivoire,Comoe,Côte d'Ivoire | Comoe,6.0762474,-3.3082115
+Côte d'Ivoire,Denguele,Côte d'Ivoire | Denguele,9.6380415,-7.3900097
+Côte d'Ivoire,Goh-Djiboua,Côte d'Ivoire | Goh-Djiboua,5.9536464,-5.6069906
+Côte d'Ivoire,Lacs,Côte d'Ivoire | Lacs,7.0523847,-4.4419131
+Côte d'Ivoire,Lagunes,Côte d'Ivoire | Lagunes,5.8451583,-4.2931136
+Côte d'Ivoire,Montagnes,Côte d'Ivoire | Montagnes,6.9418251,-7.6541621
+Côte d'Ivoire,Sassandra-Marahoue,Côte d'Ivoire | Sassandra-Marahoue,7.0551607,-6.336856
+Côte d'Ivoire,Savanes,Côte d'Ivoire | Savanes,9.5652587,-5.5594265
+Côte d'Ivoire,Valle Du Bandama,Côte d'Ivoire | Valle Du Bandama,7.6794136,-5.0910803
+Côte d'Ivoire,Woroba,Côte d'Ivoire | Woroba,8.3713178,-6.7463262
+Côte d'Ivoire,Yamoussoukro,Côte d'Ivoire | Yamoussoukro,6.8200066,-5.2776034
+Côte d'Ivoire,Zanzan,Côte d'Ivoire | Zanzan,8.6702847,-3.3447445
+Democratic Republic of the Congo,Bas-Uele,Democratic Republic of the Congo | Bas-Uele,3.6970103,25.1913869
+Democratic Republic of the Congo,Equateur,Democratic Republic of the Congo | Equateur,0.06196,19.1407767
+Democratic Republic of the Congo,Haut-Katanga,Democratic Republic of the Congo | Haut-Katanga,-10.646471,27.630677
+Democratic Republic of the Congo,Haut-Lomami,Democratic Republic of the Congo | Haut-Lomami,-8.1495036,25.5557963
+Democratic Republic of the Congo,Haut-Uele,Democratic Republic of the Congo | Haut-Uele,3.3424005,28.7372818
+Democratic Republic of the Congo,Ituri,Democratic Republic of the Congo | Ituri,2.1015973,29.0559738
+Democratic Republic of the Congo,Kasai,Democratic Republic of the Congo | Kasai,-6.5623601,20.951668
+Democratic Republic of the Congo,Kasai Central,Democratic Republic of the Congo | Kasai Central,-6.3267199,22.3402147
+Democratic Republic of the Congo,Kasai Oriental,Democratic Republic of the Congo | Kasai Oriental,-6.1536291,23.5960517
+Democratic Republic of the Congo,Kinshasa,Democratic Republic of the Congo | Kinshasa,-4.32171,15.3122511
+Democratic Republic of the Congo,Kongo Central,Democratic Republic of the Congo | Kongo Central,-5.3102193,14.2972115
+Democratic Republic of the Congo,Kwango,Democratic Republic of the Congo | Kwango,-6.1822381,17.7711691
+Democratic Republic of the Congo,Kwilu,Democratic Republic of the Congo | Kwilu,-4.8108497,18.805534
+Democratic Republic of the Congo,Lomami,Democratic Republic of the Congo | Lomami,-6.4044023,24.6475773
+Democratic Republic of the Congo,Lualaba,Democratic Republic of the Congo | Lualaba,-9.6969149,23.0225439
+Democratic Republic of the Congo,Mai-Ndombe,Democratic Republic of the Congo | Mai-Ndombe,-2.5406945,18.6065732
+Democratic Republic of the Congo,Maniema,Democratic Republic of the Congo | Maniema,-2.4956685,25.9520292
+Democratic Republic of the Congo,Mongala,Democratic Republic of the Congo | Mongala,2.0295097,21.1757928
+Democratic Republic of the Congo,Nord-Kivu,Democratic Republic of the Congo | Nord-Kivu,-0.5645647,28.7061945
+Democratic Republic of the Congo,Nord-Ubangi,Democratic Republic of the Congo | Nord-Ubangi,4.0175657,21.3779242
+Democratic Republic of the Congo,Sankuru,Democratic Republic of the Congo | Sankuru,-3.7735912,23.4487595
+Democratic Republic of the Congo,Sud-Kivu,Democratic Republic of the Congo | Sud-Kivu,-3.2968958,28.1674008
+Democratic Republic of the Congo,Sud-Ubangi,Democratic Republic of the Congo | Sud-Ubangi,3.3283335,19.4627581
+Democratic Republic of the Congo,Tanganyka,Democratic Republic of the Congo | Tanganyka,-11.7197279,27.4737892
+Democratic Republic of the Congo,Tshopo,Democratic Republic of the Congo | Tshopo,0.2077202,25.6323668
+Democratic Republic of the Congo,Tshuapa,Democratic Republic of the Congo | Tshuapa,-0.4530938,21.6906792
+Ethiopia,Addis Ababa,Ethiopia | Addis Ababa,9.0358119,38.7524315
+Ethiopia,Afar,Ethiopia | Afar,11.7108206,41.0330866
+Ethiopia,Amhara,Ethiopia | Amhara,11.5,38.5
+Ethiopia,Benishangul Gumz,Ethiopia | Benishangul Gumz,10.0597806,34.5427386
+Ethiopia,Dire Dawa,Ethiopia | Dire Dawa,9.5912196,41.9797191
+Ethiopia,Gambela,Ethiopia | Gambela,7.8102647,34.1822172
+Ethiopia,Harari,Ethiopia | Harari,9.2905517,42.1885672
+Ethiopia,Oromia,Ethiopia | Oromia,7.6721644,40.0299727
+Ethiopia,SNNP,Ethiopia | SNNP,7.0501782,38.485562
+Ethiopia,Sidama,Ethiopia | Sidama,6.6507504,38.4796794
+Ethiopia,Somali,Ethiopia | Somali,7.2629844,43.5360531
+Ethiopia,Tigray,Ethiopia | Tigray,13.881273,39.127495
+Gambia,Central River,Gambia | Central River,13.5750739,-14.7797147
+Gambia,Kanifing Municipal Council,Gambia | Kanifing Municipal Council,13.4536107,-16.6546503
+Gambia,Lower River,Gambia | Lower River,13.3978304,-15.7263312
+Gambia,North Bank,Gambia | North Bank,13.4731283,-16.1334361
+Gambia,Upper River,Gambia | Upper River,13.4049977,-14.1495576
+Gambia,West Coast,Gambia | West Coast,13.258513,-16.4999051
+Ghana,Ahafo,Ghana | Ahafo,6.9096645,-2.2330123
+Ghana,Ashanti,Ghana | Ashanti,6.8003319,-1.5188142
+Ghana,Bono,Ghana | Bono,10.4032142,-2.7020869
+Ghana,Bono East,Ghana | Bono East,7.8035236,-1.0876492
+Ghana,Central,Ghana | Central,5.7244148,-1.3761749
+Ghana,Eastern,Ghana | Eastern,6.446877,-0.3770964
+Ghana,Greater Accra,Ghana | Greater Accra,5.8101532,0.0995242
+Ghana,Northern,Ghana | Northern,9.6600005,-0.3943799
+Ghana,Northern East,Ghana | Northern East,8.5451414,-0.5157291
+Ghana,Oti,Ghana | Oti,8.0649971,0.1801618
+Ghana,Savannah,Ghana | Savannah,9.1400654,-1.7111234
+Ghana,Upper East,Ghana | Upper East,10.8070481,-0.6870286
+Ghana,Upper West,Ghana | Upper West,10.3669525,-2.0921426
+Ghana,Volta,Ghana | Volta,6.5348624,0.4556055
+Ghana,Western,Ghana | Western,5.4261241,-2.1286574
+Ghana,Western North,Ghana | Western North,6.4544387,-2.3180845
+Kenya,Baringo,Kenya | Baringo,0.71401,36.0172739
+Kenya,Bomet,Kenya | Bomet,-0.7196054,35.2399625
+Kenya,Bungoma,Kenya | Bungoma,0.7829245,34.7191681
+Kenya,Busia,Kenya | Busia,0.3712048,34.2647952
+Kenya,Elgeyo/marakwet,Kenya | Elgeyo/marakwet,0.7422191,35.5618083
+Kenya,Embu,Kenya | Embu,-0.5359479,37.6652884
+Kenya,Garissa,Kenya | Garissa,-0.5236333,40.3564053
+Kenya,Homa Bay,Kenya | Homa Bay,-0.5639601,34.3187819
+Kenya,Isiolo,Kenya | Isiolo,1.00606,38.7478954
+Kenya,Kajiado,Kenya | Kajiado,-2.121717,36.786255
+Kenya,Kakamega,Kenya | Kakamega,0.4957104,34.8015489
+Kenya,Kericho,Kenya | Kericho,-0.3209968,35.2261276
+Kenya,Kiambu,Kenya | Kiambu,-1.036395,36.8431312
+Kenya,Kilifi,Kenya | Kilifi,-3.1507392,39.6750716
+Kenya,Kirinyaga,Kenya | Kirinyaga,-0.468878,37.3027681
+Kenya,Kisii,Kenya | Kisii,-0.7389425,34.7539855
+Kenya,Kisumu,Kenya | Kisumu,-0.1029109,34.7541761
+Kenya,Kitui,Kenya | Kitui,-1.5642219,38.3728116
+Kenya,Kwale,Kenya | Kwale,-4.1836067,39.105095
+Kenya,Laikipia,Kenya | Laikipia,0.2858452,36.8257711
+Kenya,Lamu,Kenya | Lamu,-2.2675396,40.9010641
+Kenya,Machakos,Kenya | Machakos,-1.2790046,37.3952698
+Kenya,Makueni,Kenya | Makueni,-2.257093,37.8771715
+Kenya,Mandera,Kenya | Mandera,3.2285332,40.7056153
+Kenya,Marsabit,Kenya | Marsabit,2.8579582,37.7154892
+Kenya,Meru,Kenya | Meru,0.2254509,37.7772624
+Kenya,Migori,Kenya | Migori,-1.0192236,34.3095427
+Kenya,Mombasa,Kenya | Mombasa,-4.05052,39.667169
+Kenya,Murang’a,Kenya | Murang’a,-0.8317087,37.0049216
+Kenya,Nairobi City,Kenya | Nairobi City,-1.3221852,36.773682
+Kenya,Nakuru,Kenya | Nakuru,-0.2802724,36.0712048
+Kenya,Nandi,Kenya | Nandi,0.2253933,35.1244929
+Kenya,Narok,Kenya | Narok,-1.2779366,35.4774228
+Kenya,Nyamira,Kenya | Nyamira,-0.6517907,34.934167
+Kenya,Nyandarua,Kenya | Nyandarua,-0.3917064,36.4977397
+Kenya,Nyeri,Kenya | Nyeri,-0.3212105,36.9295615
+Kenya,Samburu,Kenya | Samburu,1.5394463,36.942166
+Kenya,Siaya,Kenya | Siaya,-0.0604013,34.200135
+Kenya,Taita/taveta,Kenya | Taita/taveta,-3.4178355,38.3670676
+Kenya,Tana River,Kenya | Tana River,-1.5365119,39.5508374
+Kenya,Tharaka-Nithi,Kenya | Tharaka-Nithi,-0.1937081,37.961405
+Kenya,Trans Nzoia,Kenya | Trans Nzoia,1.0454582,34.979044
+Kenya,Turkana,Kenya | Turkana,3.5258945,36.0742949
+Kenya,Uasin Gishu,Kenya | Uasin Gishu,0.4771938,35.3050597
+Kenya,Vihiga,Kenya | Vihiga,0.0819284,34.7084197
+Kenya,Wajir,Kenya | Wajir,1.9394402,40.024736
+Kenya,West Pokot,Kenya | West Pokot,1.8798608,35.210613
+Mali,Bamako,Mali | Bamako,12.6132656,-7.9847391
+Mali,Gao,Mali | Gao,16.2788129,-0.0412392
+Mali,Kayes,Mali | Kayes,13.8001844,-10.2245548
+Mali,Kidal,Mali | Kidal,19.802089,0.7253125
+Mali,Koulikoro,Mali | Koulikoro,13.4812348,-7.6106507
+Mali,Mopti,Mali | Mopti,14.514489,-3.6464581
+Mali,Segou,Mali | Segou,13.441518,-6.268147
+Mali,Sikasso,Mali | Sikasso,11.529684,-6.8663259
+Mali,Tombouctou,Mali | Tombouctou,16.7719091,-3.0087272
+Mozambique,Cabo Delgado,Mozambique | Cabo Delgado,-12.4254942,39.4168743
+Mozambique,Cidade De Maputo,Mozambique | Cidade De Maputo,-25.966213,32.56745
+Mozambique,Gaza,Mozambique | Gaza,-23.328398,32.8066057
+Mozambique,Inhambane,Mozambique | Inhambane,-22.779116,34.5661741
+Mozambique,Manica,Mozambique | Manica,-19.0400995,33.4318137
+Mozambique,Maputo,Mozambique | Maputo,-25.966213,32.56745
+Mozambique,Nampula,Mozambique | Nampula,-14.966969,39.2707752
+Mozambique,Niassa,Mozambique | Niassa,-13.0638577,36.4669964
+Mozambique,Sofala,Mozambique | Sofala,-19.0771666,34.7164804
+Mozambique,Tete,Mozambique | Tete,-15.5205193,32.7682742
+Mozambique,Zambezia,Mozambique | Zambezia,-16.6460178,36.991932
+Niger,Agadez,Niger | Agadez,16.972556,7.990739
+Niger,Diffa,Niger | Diffa,13.3130749,12.6136611
+Niger,Dosso,Niger | Dosso,13.0496369,3.1944647
+Niger,Maradi,Niger | Maradi,13.501206,7.102534
+Niger,Niamey,Niger | Niamey,13.524834,2.109823
+Niger,Tahoua,Niger | Tahoua,14.889922,5.262149
+Niger,Tillabery,Niger | Tillabery,13.5488565,2.0673498
+Niger,Zinder,Niger | Zinder,13.8063421,8.9891659
+Nigeria,Abia,Nigeria | Abia,5.4540953,7.5153071
+Nigeria,Abuja,Nigeria | Abuja,9.0643305,7.4892974
+Nigeria,Adamawa,Nigeria | Adamawa,9.5129772,12.3881887
+Nigeria,Akwa Ibom,Nigeria | Akwa Ibom,4.990638,7.7966205
+Nigeria,Anambra,Nigeria | Anambra,6.2183136,6.9531842
+Nigeria,Bauchi,Nigeria | Bauchi,10.6228284,10.0287754
+Nigeria,Bayelsa,Nigeria | Bayelsa,4.7629786,6.028898
+Nigeria,Benue,Nigeria | Benue,7.3505747,8.7772877
+Nigeria,Borno,Nigeria | Borno,12.1875392,13.3080034
+Nigeria,Cross River,Nigeria | Cross River,5.8671966,8.5204774
+Nigeria,Delta,Nigeria | Delta,5.5273061,6.1784167
+Nigeria,Ebonyi,Nigeria | Ebonyi,6.1996918,8.0348906
+Nigeria,Edo,Nigeria | Edo,6.6076575,5.9722713
+Nigeria,Ekiti,Nigeria | Ekiti,7.736891,5.2738326
+Nigeria,Enugu,Nigeria | Enugu,6.5536094,7.4143061
+Nigeria,Gombe,Nigeria | Gombe,10.4304018,11.2065408
+Nigeria,Imo,Nigeria | Imo,5.5859456,7.0669651
+Nigeria,Jigawa,Nigeria | Jigawa,12.3252362,9.5103296
+Nigeria,Kaduna,Nigeria | Kaduna,10.3825318,7.8533226
+Nigeria,Kano,Nigeria | Kano,11.9939978,8.5219738
+Nigeria,Katsina,Nigeria | Katsina,12.5630825,7.6207063
+Nigeria,Kebbi,Nigeria | Kebbi,11.4167574,4.1074545
+Nigeria,Kogi,Nigeria | Kogi,7.7949602,6.6868669
+Nigeria,Kwara,Nigeria | Kwara,8.8367891,4.6688487
+Nigeria,Lagos,Nigeria | Lagos,6.4550575,3.3941795
+Nigeria,Nassarawa,Nigeria | Nassarawa,8.4387868,8.2382849
+Nigeria,Niger,Nigeria | Niger,9.9326083,5.6511088
+Nigeria,Ogun,Nigeria | Ogun,6.9788582,3.4389293
+Nigeria,Ondo,Nigeria | Ondo,7.0209686,5.0567477
+Nigeria,Osun,Nigeria | Osun,7.5484047,4.4978307
+Nigeria,Oyo,Nigeria | Oyo,8.2151249,3.5642897
+Nigeria,Plateau,Nigeria | Plateau,9.0583446,9.6826289
+Nigeria,Rivers,Nigeria | Rivers,4.8416028,6.8604088
+Nigeria,Sokoto,Nigeria | Sokoto,13.0611195,5.3152203
+Nigeria,Taraba,Nigeria | Taraba,8.0141334,10.7376336
+Nigeria,Yobe,Nigeria | Yobe,12.1233242,11.5065937
+Nigeria,Zamfara,Nigeria | Zamfara,12.0078998,6.4191432
+Senegal,Dakar,Senegal | Dakar,14.693425,-17.447938
+Senegal,Diourbel,Senegal | Diourbel,14.784454,-16.0316451
+Senegal,Fatick,Senegal | Fatick,13.9406041,-16.4024021
+Senegal,Kaffrine,Senegal | Kaffrine,14.2485357,-15.2354792
+Senegal,Kaolack,Senegal | Kaolack,14.138815,-16.076391
+Senegal,Kedougou,Senegal | Kedougou,12.5570752,-12.1855655
+Senegal,Kolda,Senegal | Kolda,13.1291507,-14.4181474
+Senegal,Louga,Senegal | Louga,15.3966885,-15.6779283
+Senegal,Matam,Senegal | Matam,15.2681436,-13.6991606
+Senegal,Saint-Louis,Senegal | Saint-Louis,16.0280445,-16.5048686
+Senegal,Sedhiou,Senegal | Sedhiou,12.9102548,-15.5529839
+Senegal,Tambacounda,Senegal | Tambacounda,13.8686324,-13.3190328
+Senegal,Thies,Senegal | Thies,14.791461,-16.925605
+Senegal,Ziguinchor,Senegal | Ziguinchor,12.5634929,-16.2724609
+Sudan,Abyei PCA,Sudan | Abyei PCA,9.5,28.6
+Sudan,Aj Jazirah,Sudan | Aj Jazirah,14.9294462,33.455856
+Sudan,Blue Nile,Sudan | Blue Nile,11.256454,34.0497188
+Sudan,Central Darfur,Sudan | Central Darfur,12.2968786,23.226721
+Sudan,East Darfur,Sudan | East Darfur,11.2231983,26.5858041
+Sudan,Gedaref,Sudan | Gedaref,14.040941,35.398832
+Sudan,Kassala,Sudan | Kassala,16.0431989,36.0181112
+Sudan,Khartoum,Sudan | Khartoum,15.5635972,32.5349123
+Sudan,North Darfur,Sudan | North Darfur,16.0,26.0
+Sudan,North Kordofan,Sudan | North Kordofan,15.0,29.9999999
+Sudan,Northern,Sudan | Northern,19.0,30.0
+Sudan,Red Sea,Sudan | Red Sea,20.0,36.0
+Sudan,River Nile,Sudan | River Nile,18.3881943,33.7451255
+Sudan,Sennar,Sudan | Sennar,12.927744,34.0137251
+Sudan,South Darfur,Sudan | South Darfur,11.0,25.0
+Sudan,South Kordofan,Sudan | South Kordofan,11.8622772,30.4678803
+Sudan,West Darfur,Sudan | West Darfur,13.4263009,22.6574884
+Sudan,West Kordofan,Sudan | West Kordofan,12.0,28.5
+Sudan,White Nile,Sudan | White Nile,13.5102189,32.3934634
+Tanzania,Arusha,Tanzania | Arusha,-3.3696827,36.6880794
+Tanzania,Dar-es-salaam,Tanzania | Dar-es-salaam,-6.8160837,39.2803583
+Tanzania,Dodoma,Tanzania | Dodoma,-6.1791181,35.7468174
+Tanzania,Geita,Tanzania | Geita,-3.1865265,32.0855702
+Tanzania,Iringa,Tanzania | Iringa,-7.7742718,35.4826339
+Tanzania,Kagera,Tanzania | Kagera,-1.5825315,31.4798031
+Tanzania,Kaskazini Pemba,Tanzania | Kaskazini Pemba,-5.0153101,39.7313864
+Tanzania,Kaskazini Unguja,Tanzania | Kaskazini Unguja,-5.9347636,39.2842761
+Tanzania,Katavi,Tanzania | Katavi,-6.3015493,30.9278274
+Tanzania,Kigoma,Tanzania | Kigoma,-4.5126571,30.0050533
+Tanzania,Kilimanjaro,Tanzania | Kilimanjaro,-3.0786534,37.4198556
+Tanzania,Kusini Pemba,Tanzania | Kusini Pemba,-5.2850214,39.7131087
+Tanzania,Kusini Unguja,Tanzania | Kusini Unguja,-6.2083752,39.3579634
+Tanzania,Lindi,Tanzania | Lindi,-9.3985098,37.8997467
+Tanzania,Manyara,Tanzania | Manyara,-4.072751,35.8521735
+Tanzania,Mara,Tanzania | Mara,-1.6409527,33.8421608
+Tanzania,Mbeya,Tanzania | Mbeya,-8.6131228,33.3341957
+Tanzania,Mjini Magharibi,Tanzania | Mjini Magharibi,-6.1653854,39.2386951
+Tanzania,Morogoro,Tanzania | Morogoro,-7.0842931,37.4232686
+Tanzania,Mtwara,Tanzania | Mtwara,-10.6990264,39.0217984
+Tanzania,Mwanza,Tanzania | Mwanza,-2.5196915,32.9014417
+Tanzania,Njombe,Tanzania | Njombe,-9.1210886,34.4316775
+Tanzania,Pwani,Tanzania | Pwani,-7.1160874,38.7300111
+Tanzania,Rukwa,Tanzania | Rukwa,-7.7511321,30.9487902
+Tanzania,Ruvuma,Tanzania | Ruvuma,-10.749721,35.6616934
+Tanzania,Shinyanga,Tanzania | Shinyanga,-3.7622225,33.2320361
+Tanzania,Simiyu,Tanzania | Simiyu,-3.1328347,34.1837946
+Tanzania,Singida,Tanzania | Singida,-5.2902148,34.6367444
+Tanzania,Songwe,Tanzania | Songwe,-8.2769421,32.8617443
+Tanzania,Tabora,Tanzania | Tabora,-5.1913822,32.5080629
+Tanzania,Tanga,Tanzania | Tanga,-5.202134,38.2275548
+Uganda,Central,Uganda | Central,0.326902,32.5841039
+Uganda,Eastern,Uganda | Eastern,0.7094575,33.6804632
+Uganda,Northern,Uganda | Northern,1.1036533,34.1728333
+Uganda,Western,Uganda | Western,-0.3551866,31.548872
+Zambia,Central,Zambia | Central,-14.183507,29.0375543
+Zambia,Copperbelt,Zambia | Copperbelt,-13.0214171,27.8876177
+Zambia,Eastern,Zambia | Eastern,-13.6514737,31.9958539
+Zambia,Luapula,Zambia | Luapula,-10.4680244,29.1275609
+Zambia,Lusaka,Zambia | Lusaka,-15.4163395,28.2818414
+Zambia,Muchinga,Zambia | Muchinga,-11.1005259,31.639964
+Zambia,North-Western,Zambia | North-Western,-13.0143658,25.4624692
+Zambia,Northern,Zambia | Northern,-9.4514165,30.8881001
+Zambia,Southern,Zambia | Southern,-16.5381715,26.7374997
+Zambia,Western,Zambia | Western,-15.8543496,23.8016799
