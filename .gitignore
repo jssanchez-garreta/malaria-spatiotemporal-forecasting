@@ -216,3 +216,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# OS & Editor Artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Saved Keras / TensorFlow Binary Weights
+*.h5
+*.keras
+
