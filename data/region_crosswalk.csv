@@ -1,0 +1,341 @@
+region_id,country,map_admin1_name,country_region_key,eco_climatic_regime
+REG_001,Angola,Bengo,Angola | Bengo,Tropical/Humid
+REG_002,Angola,Benguela,Angola | Benguela,Tropical/Humid
+REG_003,Angola,Bie,Angola | Bie,Tropical/Humid
+REG_004,Angola,Cabinda,Angola | Cabinda,Tropical/Humid
+REG_005,Angola,Cunene,Angola | Cunene,Tropical/Humid
+REG_006,Angola,Huambo,Angola | Huambo,Tropical/Humid
+REG_007,Angola,Huila,Angola | Huila,Tropical/Humid
+REG_008,Angola,Kuando Kubango,Angola | Kuando Kubango,Tropical/Humid
+REG_009,Angola,Kwanza Norte,Angola | Kwanza Norte,Tropical/Humid
+REG_010,Angola,Kwanza Sul,Angola | Kwanza Sul,Tropical/Humid
+REG_011,Angola,Luanda,Angola | Luanda,Tropical/Humid
+REG_012,Angola,Lunda Norte,Angola | Lunda Norte,Tropical/Humid
+REG_013,Angola,Lunda Sul,Angola | Lunda Sul,Tropical/Humid
+REG_014,Angola,Malanje,Angola | Malanje,Tropical/Humid
+REG_015,Angola,Moxico,Angola | Moxico,Tropical/Humid
+REG_016,Angola,Namibe,Angola | Namibe,Tropical/Humid
+REG_017,Angola,Uige,Angola | Uige,Tropical/Humid
+REG_018,Angola,Zaire,Angola | Zaire,Tropical/Humid
+REG_019,Benin,Alibori,Benin | Alibori,Tropical/Humid
+REG_020,Benin,Atacora,Benin | Atacora,Tropical/Humid
+REG_021,Benin,Atlantique,Benin | Atlantique,Tropical/Humid
+REG_022,Benin,Borgou,Benin | Borgou,Tropical/Humid
+REG_023,Benin,Collines,Benin | Collines,Tropical/Humid
+REG_024,Benin,Couffo,Benin | Couffo,Tropical/Humid
+REG_025,Benin,Donga,Benin | Donga,Tropical/Humid
+REG_026,Benin,Littoral,Benin | Littoral,Tropical/Humid
+REG_027,Benin,Mono,Benin | Mono,Tropical/Humid
+REG_028,Benin,Oueme,Benin | Oueme,Tropical/Humid
+REG_029,Benin,Plateau,Benin | Plateau,Tropical/Humid
+REG_030,Benin,Zou,Benin | Zou,Tropical/Humid
+REG_031,Burkina Faso,Boucle du Mouhoun,Burkina Faso | Boucle du Mouhoun,Arid/Sahelian
+REG_032,Burkina Faso,Cascades,Burkina Faso | Cascades,Arid/Sahelian
+REG_033,Burkina Faso,Centre,Burkina Faso | Centre,Arid/Sahelian
+REG_034,Burkina Faso,Centre-Est,Burkina Faso | Centre-Est,Arid/Sahelian
+REG_035,Burkina Faso,Centre-Nord,Burkina Faso | Centre-Nord,Arid/Sahelian
+REG_036,Burkina Faso,Centre-Ouest,Burkina Faso | Centre-Ouest,Arid/Sahelian
+REG_037,Burkina Faso,Centre-Sud,Burkina Faso | Centre-Sud,Arid/Sahelian
+REG_038,Burkina Faso,Est,Burkina Faso | Est,Arid/Sahelian
+REG_039,Burkina Faso,Hauts-Bassins,Burkina Faso | Hauts-Bassins,Arid/Sahelian
+REG_040,Burkina Faso,Nord,Burkina Faso | Nord,Arid/Sahelian
+REG_041,Burkina Faso,Plateau Central,Burkina Faso | Plateau Central,Arid/Sahelian
+REG_042,Burkina Faso,Sahel,Burkina Faso | Sahel,Arid/Sahelian
+REG_043,Burkina Faso,Sud-Ouest,Burkina Faso | Sud-Ouest,Arid/Sahelian
+REG_044,Cameroon,Adamaoua,Cameroon | Adamaoua,Tropical/Humid
+REG_045,Cameroon,Centre,Cameroon | Centre,Tropical/Humid
+REG_046,Cameroon,Est,Cameroon | Est,Tropical/Humid
+REG_047,Cameroon,Extreme Nord,Cameroon | Extreme Nord,Tropical/Humid
+REG_048,Cameroon,Littoral,Cameroon | Littoral,Tropical/Humid
+REG_049,Cameroon,Nord,Cameroon | Nord,Tropical/Humid
+REG_050,Cameroon,North West,Cameroon | North West,Tropical/Humid
+REG_051,Cameroon,Ouest,Cameroon | Ouest,Tropical/Humid
+REG_052,Cameroon,South West,Cameroon | South West,Tropical/Humid
+REG_053,Cameroon,Sud,Cameroon | Sud,Tropical/Humid
+REG_054,Chad,Barh el Ghazel,Chad | Barh el Ghazel,Arid/Sahelian
+REG_055,Chad,Batha,Chad | Batha,Arid/Sahelian
+REG_056,Chad,Borkou,Chad | Borkou,Arid/Sahelian
+REG_057,Chad,Chari-Baguirmi,Chad | Chari-Baguirmi,Arid/Sahelian
+REG_058,Chad,Ennedi Est,Chad | Ennedi Est,Arid/Sahelian
+REG_059,Chad,Ennedi Ouest,Chad | Ennedi Ouest,Arid/Sahelian
+REG_060,Chad,Guera,Chad | Guera,Arid/Sahelian
+REG_061,Chad,Hadjer-Lamis,Chad | Hadjer-Lamis,Arid/Sahelian
+REG_062,Chad,Kanem,Chad | Kanem,Arid/Sahelian
+REG_063,Chad,Lac,Chad | Lac,Arid/Sahelian
+REG_064,Chad,Logone Occidental,Chad | Logone Occidental,Arid/Sahelian
+REG_065,Chad,Logone Oriental,Chad | Logone Oriental,Arid/Sahelian
+REG_066,Chad,Mandoul,Chad | Mandoul,Arid/Sahelian
+REG_067,Chad,Mayo-Kebbi Est,Chad | Mayo-Kebbi Est,Arid/Sahelian
+REG_068,Chad,Mayo-Kebbi Ouest,Chad | Mayo-Kebbi Ouest,Arid/Sahelian
+REG_069,Chad,Moyen-Chari,Chad | Moyen-Chari,Arid/Sahelian
+REG_070,Chad,Ouaddai,Chad | Ouaddai,Arid/Sahelian
+REG_071,Chad,Salamat,Chad | Salamat,Arid/Sahelian
+REG_072,Chad,Sila,Chad | Sila,Arid/Sahelian
+REG_073,Chad,Tandjile,Chad | Tandjile,Arid/Sahelian
+REG_074,Chad,Tibesti,Chad | Tibesti,Arid/Sahelian
+REG_075,Chad,Ville de N'Djamena,Chad | Ville de N'Djamena,Arid/Sahelian
+REG_076,Chad,Wadi Fira,Chad | Wadi Fira,Arid/Sahelian
+REG_077,Côte d'Ivoire,Abidjan,Côte d'Ivoire | Abidjan,Tropical/Humid
+REG_078,Côte d'Ivoire,Bas-Sassandra,Côte d'Ivoire | Bas-Sassandra,Tropical/Humid
+REG_079,Côte d'Ivoire,Comoe,Côte d'Ivoire | Comoe,Tropical/Humid
+REG_080,Côte d'Ivoire,Denguele,Côte d'Ivoire | Denguele,Tropical/Humid
+REG_081,Côte d'Ivoire,Goh-Djiboua,Côte d'Ivoire | Goh-Djiboua,Tropical/Humid
+REG_082,Côte d'Ivoire,Lacs,Côte d'Ivoire | Lacs,Tropical/Humid
+REG_083,Côte d'Ivoire,Lagunes,Côte d'Ivoire | Lagunes,Tropical/Humid
+REG_084,Côte d'Ivoire,Montagnes,Côte d'Ivoire | Montagnes,Tropical/Humid
+REG_085,Côte d'Ivoire,Sassandra-Marahoue,Côte d'Ivoire | Sassandra-Marahoue,Tropical/Humid
+REG_086,Côte d'Ivoire,Savanes,Côte d'Ivoire | Savanes,Tropical/Humid
+REG_087,Côte d'Ivoire,Valle Du Bandama,Côte d'Ivoire | Valle Du Bandama,Tropical/Humid
+REG_088,Côte d'Ivoire,Woroba,Côte d'Ivoire | Woroba,Tropical/Humid
+REG_089,Côte d'Ivoire,Yamoussoukro,Côte d'Ivoire | Yamoussoukro,Tropical/Humid
+REG_090,Côte d'Ivoire,Zanzan,Côte d'Ivoire | Zanzan,Tropical/Humid
+REG_091,Democratic Republic of the Congo,Bas-Uele,Democratic Republic of the Congo | Bas-Uele,Tropical/Humid
+REG_092,Democratic Republic of the Congo,Equateur,Democratic Republic of the Congo | Equateur,Tropical/Humid
+REG_093,Democratic Republic of the Congo,Haut-Katanga,Democratic Republic of the Congo | Haut-Katanga,Tropical/Humid
+REG_094,Democratic Republic of the Congo,Haut-Lomami,Democratic Republic of the Congo | Haut-Lomami,Tropical/Humid
+REG_095,Democratic Republic of the Congo,Haut-Uele,Democratic Republic of the Congo | Haut-Uele,Tropical/Humid
+REG_096,Democratic Republic of the Congo,Ituri,Democratic Republic of the Congo | Ituri,Tropical/Humid
+REG_097,Democratic Republic of the Congo,Kasai,Democratic Republic of the Congo | Kasai,Tropical/Humid
+REG_098,Democratic Republic of the Congo,Kasai Central,Democratic Republic of the Congo | Kasai Central,Tropical/Humid
+REG_099,Democratic Republic of the Congo,Kasai Oriental,Democratic Republic of the Congo | Kasai Oriental,Tropical/Humid
+REG_100,Democratic Republic of the Congo,Kinshasa,Democratic Republic of the Congo | Kinshasa,Tropical/Humid
+REG_101,Democratic Republic of the Congo,Kongo Central,Democratic Republic of the Congo | Kongo Central,Tropical/Humid
+REG_102,Democratic Republic of the Congo,Kwango,Democratic Republic of the Congo | Kwango,Tropical/Humid
+REG_103,Democratic Republic of the Congo,Kwilu,Democratic Republic of the Congo | Kwilu,Tropical/Humid
+REG_104,Democratic Republic of the Congo,Lomami,Democratic Republic of the Congo | Lomami,Tropical/Humid
+REG_105,Democratic Republic of the Congo,Lualaba,Democratic Republic of the Congo | Lualaba,Tropical/Humid
+REG_106,Democratic Republic of the Congo,Mai-Ndombe,Democratic Republic of the Congo | Mai-Ndombe,Tropical/Humid
+REG_107,Democratic Republic of the Congo,Maniema,Democratic Republic of the Congo | Maniema,Tropical/Humid
+REG_108,Democratic Republic of the Congo,Mongala,Democratic Republic of the Congo | Mongala,Tropical/Humid
+REG_109,Democratic Republic of the Congo,Nord-Kivu,Democratic Republic of the Congo | Nord-Kivu,Tropical/Humid
+REG_110,Democratic Republic of the Congo,Nord-Ubangi,Democratic Republic of the Congo | Nord-Ubangi,Tropical/Humid
+REG_111,Democratic Republic of the Congo,Sankuru,Democratic Republic of the Congo | Sankuru,Tropical/Humid
+REG_112,Democratic Republic of the Congo,Sud-Kivu,Democratic Republic of the Congo | Sud-Kivu,Tropical/Humid
+REG_113,Democratic Republic of the Congo,Sud-Ubangi,Democratic Republic of the Congo | Sud-Ubangi,Tropical/Humid
+REG_114,Democratic Republic of the Congo,Tanganyka,Democratic Republic of the Congo | Tanganyka,Tropical/Humid
+REG_115,Democratic Republic of the Congo,Tshopo,Democratic Republic of the Congo | Tshopo,Tropical/Humid
+REG_116,Democratic Republic of the Congo,Tshuapa,Democratic Republic of the Congo | Tshuapa,Tropical/Humid
+REG_117,Ethiopia,Addis Ababa,Ethiopia | Addis Ababa,Transitional/Highland
+REG_118,Ethiopia,Afar,Ethiopia | Afar,Transitional/Highland
+REG_119,Ethiopia,Amhara,Ethiopia | Amhara,Transitional/Highland
+REG_120,Ethiopia,Benishangul Gumz,Ethiopia | Benishangul Gumz,Transitional/Highland
+REG_121,Ethiopia,Dire Dawa,Ethiopia | Dire Dawa,Transitional/Highland
+REG_122,Ethiopia,Gambela,Ethiopia | Gambela,Transitional/Highland
+REG_123,Ethiopia,Harari,Ethiopia | Harari,Transitional/Highland
+REG_124,Ethiopia,Oromia,Ethiopia | Oromia,Transitional/Highland
+REG_125,Ethiopia,SNNP,Ethiopia | SNNP,Transitional/Highland
+REG_126,Ethiopia,Sidama,Ethiopia | Sidama,Transitional/Highland
+REG_127,Ethiopia,Somali,Ethiopia | Somali,Transitional/Highland
+REG_128,Ethiopia,Tigray,Ethiopia | Tigray,Transitional/Highland
+REG_129,Gambia,Central River,Gambia | Central River,Tropical/Humid
+REG_130,Gambia,Kanifing Municipal Council,Gambia | Kanifing Municipal Council,Tropical/Humid
+REG_131,Gambia,Lower River,Gambia | Lower River,Tropical/Humid
+REG_132,Gambia,North Bank,Gambia | North Bank,Tropical/Humid
+REG_133,Gambia,Upper River,Gambia | Upper River,Tropical/Humid
+REG_134,Gambia,West Coast,Gambia | West Coast,Tropical/Humid
+REG_135,Ghana,Ahafo,Ghana | Ahafo,Tropical/Humid
+REG_136,Ghana,Ashanti,Ghana | Ashanti,Tropical/Humid
+REG_137,Ghana,Bono,Ghana | Bono,Tropical/Humid
+REG_138,Ghana,Bono East,Ghana | Bono East,Tropical/Humid
+REG_139,Ghana,Central,Ghana | Central,Tropical/Humid
+REG_140,Ghana,Eastern,Ghana | Eastern,Tropical/Humid
+REG_141,Ghana,Greater Accra,Ghana | Greater Accra,Tropical/Humid
+REG_142,Ghana,Northern,Ghana | Northern,Tropical/Humid
+REG_143,Ghana,Northern East,Ghana | Northern East,Tropical/Humid
+REG_144,Ghana,Oti,Ghana | Oti,Tropical/Humid
+REG_145,Ghana,Savannah,Ghana | Savannah,Tropical/Humid
+REG_146,Ghana,Upper East,Ghana | Upper East,Tropical/Humid
+REG_147,Ghana,Upper West,Ghana | Upper West,Tropical/Humid
+REG_148,Ghana,Volta,Ghana | Volta,Tropical/Humid
+REG_149,Ghana,Western,Ghana | Western,Tropical/Humid
+REG_150,Ghana,Western North,Ghana | Western North,Tropical/Humid
+REG_151,Kenya,Baringo,Kenya | Baringo,Transitional/Highland
+REG_152,Kenya,Bomet,Kenya | Bomet,Transitional/Highland
+REG_153,Kenya,Bungoma,Kenya | Bungoma,Transitional/Highland
+REG_154,Kenya,Busia,Kenya | Busia,Transitional/Highland
+REG_155,Kenya,Elgeyo/marakwet,Kenya | Elgeyo/marakwet,Transitional/Highland
+REG_156,Kenya,Embu,Kenya | Embu,Transitional/Highland
+REG_157,Kenya,Garissa,Kenya | Garissa,Transitional/Highland
+REG_158,Kenya,Homa Bay,Kenya | Homa Bay,Transitional/Highland
+REG_159,Kenya,Isiolo,Kenya | Isiolo,Transitional/Highland
+REG_160,Kenya,Kajiado,Kenya | Kajiado,Transitional/Highland
+REG_161,Kenya,Kakamega,Kenya | Kakamega,Transitional/Highland
+REG_162,Kenya,Kericho,Kenya | Kericho,Transitional/Highland
+REG_163,Kenya,Kiambu,Kenya | Kiambu,Transitional/Highland
+REG_164,Kenya,Kilifi,Kenya | Kilifi,Transitional/Highland
+REG_165,Kenya,Kirinyaga,Kenya | Kirinyaga,Transitional/Highland
+REG_166,Kenya,Kisii,Kenya | Kisii,Transitional/Highland
+REG_167,Kenya,Kisumu,Kenya | Kisumu,Transitional/Highland
+REG_168,Kenya,Kitui,Kenya | Kitui,Transitional/Highland
+REG_169,Kenya,Kwale,Kenya | Kwale,Transitional/Highland
+REG_170,Kenya,Laikipia,Kenya | Laikipia,Transitional/Highland
+REG_171,Kenya,Lamu,Kenya | Lamu,Transitional/Highland
+REG_172,Kenya,Machakos,Kenya | Machakos,Transitional/Highland
+REG_173,Kenya,Makueni,Kenya | Makueni,Transitional/Highland
+REG_174,Kenya,Mandera,Kenya | Mandera,Transitional/Highland
+REG_175,Kenya,Marsabit,Kenya | Marsabit,Transitional/Highland
+REG_176,Kenya,Meru,Kenya | Meru,Transitional/Highland
+REG_177,Kenya,Migori,Kenya | Migori,Transitional/Highland
+REG_178,Kenya,Mombasa,Kenya | Mombasa,Transitional/Highland
+REG_179,Kenya,Murang’a,Kenya | Murang’a,Transitional/Highland
+REG_180,Kenya,Nairobi City,Kenya | Nairobi City,Transitional/Highland
+REG_181,Kenya,Nakuru,Kenya | Nakuru,Transitional/Highland
+REG_182,Kenya,Nandi,Kenya | Nandi,Transitional/Highland
+REG_183,Kenya,Narok,Kenya | Narok,Transitional/Highland
+REG_184,Kenya,Nyamira,Kenya | Nyamira,Transitional/Highland
+REG_185,Kenya,Nyandarua,Kenya | Nyandarua,Transitional/Highland
+REG_186,Kenya,Nyeri,Kenya | Nyeri,Transitional/Highland
+REG_187,Kenya,Samburu,Kenya | Samburu,Transitional/Highland
+REG_188,Kenya,Siaya,Kenya | Siaya,Transitional/Highland
+REG_189,Kenya,Taita/taveta,Kenya | Taita/taveta,Transitional/Highland
+REG_190,Kenya,Tana River,Kenya | Tana River,Transitional/Highland
+REG_191,Kenya,Tharaka-Nithi,Kenya | Tharaka-Nithi,Transitional/Highland
+REG_192,Kenya,Trans Nzoia,Kenya | Trans Nzoia,Transitional/Highland
+REG_193,Kenya,Turkana,Kenya | Turkana,Transitional/Highland
+REG_194,Kenya,Uasin Gishu,Kenya | Uasin Gishu,Transitional/Highland
+REG_195,Kenya,Vihiga,Kenya | Vihiga,Transitional/Highland
+REG_196,Kenya,Wajir,Kenya | Wajir,Transitional/Highland
+REG_197,Kenya,West Pokot,Kenya | West Pokot,Transitional/Highland
+REG_198,Mali,Bamako,Mali | Bamako,Arid/Sahelian
+REG_199,Mali,Gao,Mali | Gao,Arid/Sahelian
+REG_200,Mali,Kayes,Mali | Kayes,Arid/Sahelian
+REG_201,Mali,Kidal,Mali | Kidal,Arid/Sahelian
+REG_202,Mali,Koulikoro,Mali | Koulikoro,Arid/Sahelian
+REG_203,Mali,Mopti,Mali | Mopti,Arid/Sahelian
+REG_204,Mali,Segou,Mali | Segou,Arid/Sahelian
+REG_205,Mali,Sikasso,Mali | Sikasso,Arid/Sahelian
+REG_206,Mali,Tombouctou,Mali | Tombouctou,Arid/Sahelian
+REG_207,Mozambique,Cabo Delgado,Mozambique | Cabo Delgado,Tropical/Humid
+REG_208,Mozambique,Cidade De Maputo,Mozambique | Cidade De Maputo,Tropical/Humid
+REG_209,Mozambique,Gaza,Mozambique | Gaza,Tropical/Humid
+REG_210,Mozambique,Inhambane,Mozambique | Inhambane,Tropical/Humid
+REG_211,Mozambique,Manica,Mozambique | Manica,Tropical/Humid
+REG_212,Mozambique,Maputo,Mozambique | Maputo,Tropical/Humid
+REG_213,Mozambique,Nampula,Mozambique | Nampula,Tropical/Humid
+REG_214,Mozambique,Niassa,Mozambique | Niassa,Tropical/Humid
+REG_215,Mozambique,Sofala,Mozambique | Sofala,Tropical/Humid
+REG_216,Mozambique,Tete,Mozambique | Tete,Tropical/Humid
+REG_217,Mozambique,Zambezia,Mozambique | Zambezia,Tropical/Humid
+REG_218,Niger,Agadez,Niger | Agadez,Arid/Sahelian
+REG_219,Niger,Diffa,Niger | Diffa,Arid/Sahelian
+REG_220,Niger,Dosso,Niger | Dosso,Arid/Sahelian
+REG_221,Niger,Maradi,Niger | Maradi,Arid/Sahelian
+REG_222,Niger,Niamey,Niger | Niamey,Arid/Sahelian
+REG_223,Niger,Tahoua,Niger | Tahoua,Arid/Sahelian
+REG_224,Niger,Tillabery,Niger | Tillabery,Arid/Sahelian
+REG_225,Niger,Zinder,Niger | Zinder,Arid/Sahelian
+REG_226,Nigeria,Abia,Nigeria | Abia,Tropical/Humid
+REG_227,Nigeria,Abuja,Nigeria | Abuja,Tropical/Humid
+REG_228,Nigeria,Adamawa,Nigeria | Adamawa,Tropical/Humid
+REG_229,Nigeria,Akwa Ibom,Nigeria | Akwa Ibom,Tropical/Humid
+REG_230,Nigeria,Anambra,Nigeria | Anambra,Tropical/Humid
+REG_231,Nigeria,Bauchi,Nigeria | Bauchi,Tropical/Humid
+REG_232,Nigeria,Bayelsa,Nigeria | Bayelsa,Tropical/Humid
+REG_233,Nigeria,Benue,Nigeria | Benue,Tropical/Humid
+REG_234,Nigeria,Borno,Nigeria | Borno,Tropical/Humid
+REG_235,Nigeria,Cross River,Nigeria | Cross River,Tropical/Humid
+REG_236,Nigeria,Delta,Nigeria | Delta,Tropical/Humid
+REG_237,Nigeria,Ebonyi,Nigeria | Ebonyi,Tropical/Humid
+REG_238,Nigeria,Edo,Nigeria | Edo,Tropical/Humid
+REG_239,Nigeria,Ekiti,Nigeria | Ekiti,Tropical/Humid
+REG_240,Nigeria,Enugu,Nigeria | Enugu,Tropical/Humid
+REG_241,Nigeria,Gombe,Nigeria | Gombe,Tropical/Humid
+REG_242,Nigeria,Imo,Nigeria | Imo,Tropical/Humid
+REG_243,Nigeria,Jigawa,Nigeria | Jigawa,Tropical/Humid
+REG_244,Nigeria,Kaduna,Nigeria | Kaduna,Tropical/Humid
+REG_245,Nigeria,Kano,Nigeria | Kano,Tropical/Humid
+REG_246,Nigeria,Katsina,Nigeria | Katsina,Tropical/Humid
+REG_247,Nigeria,Kebbi,Nigeria | Kebbi,Tropical/Humid
+REG_248,Nigeria,Kogi,Nigeria | Kogi,Tropical/Humid
+REG_249,Nigeria,Kwara,Nigeria | Kwara,Tropical/Humid
+REG_250,Nigeria,Lagos,Nigeria | Lagos,Tropical/Humid
+REG_251,Nigeria,Nassarawa,Nigeria | Nassarawa,Tropical/Humid
+REG_252,Nigeria,Niger,Nigeria | Niger,Tropical/Humid
+REG_253,Nigeria,Ogun,Nigeria | Ogun,Tropical/Humid
+REG_254,Nigeria,Ondo,Nigeria | Ondo,Tropical/Humid
+REG_255,Nigeria,Osun,Nigeria | Osun,Tropical/Humid
+REG_256,Nigeria,Oyo,Nigeria | Oyo,Tropical/Humid
+REG_257,Nigeria,Plateau,Nigeria | Plateau,Tropical/Humid
+REG_258,Nigeria,Rivers,Nigeria | Rivers,Tropical/Humid
+REG_259,Nigeria,Sokoto,Nigeria | Sokoto,Tropical/Humid
+REG_260,Nigeria,Taraba,Nigeria | Taraba,Tropical/Humid
+REG_261,Nigeria,Yobe,Nigeria | Yobe,Tropical/Humid
+REG_262,Nigeria,Zamfara,Nigeria | Zamfara,Tropical/Humid
+REG_263,Senegal,Dakar,Senegal | Dakar,Arid/Sahelian
+REG_264,Senegal,Diourbel,Senegal | Diourbel,Arid/Sahelian
+REG_265,Senegal,Fatick,Senegal | Fatick,Arid/Sahelian
+REG_266,Senegal,Kaffrine,Senegal | Kaffrine,Arid/Sahelian
+REG_267,Senegal,Kaolack,Senegal | Kaolack,Arid/Sahelian
+REG_268,Senegal,Kedougou,Senegal | Kedougou,Arid/Sahelian
+REG_269,Senegal,Kolda,Senegal | Kolda,Arid/Sahelian
+REG_270,Senegal,Louga,Senegal | Louga,Arid/Sahelian
+REG_271,Senegal,Matam,Senegal | Matam,Arid/Sahelian
+REG_272,Senegal,Saint-Louis,Senegal | Saint-Louis,Arid/Sahelian
+REG_273,Senegal,Sedhiou,Senegal | Sedhiou,Arid/Sahelian
+REG_274,Senegal,Tambacounda,Senegal | Tambacounda,Arid/Sahelian
+REG_275,Senegal,Thies,Senegal | Thies,Arid/Sahelian
+REG_276,Senegal,Ziguinchor,Senegal | Ziguinchor,Arid/Sahelian
+REG_277,Sudan,Abyei PCA,Sudan | Abyei PCA,Arid/Sahelian
+REG_278,Sudan,Aj Jazirah,Sudan | Aj Jazirah,Arid/Sahelian
+REG_279,Sudan,Blue Nile,Sudan | Blue Nile,Arid/Sahelian
+REG_280,Sudan,Central Darfur,Sudan | Central Darfur,Arid/Sahelian
+REG_281,Sudan,East Darfur,Sudan | East Darfur,Arid/Sahelian
+REG_282,Sudan,Gedaref,Sudan | Gedaref,Arid/Sahelian
+REG_283,Sudan,Kassala,Sudan | Kassala,Arid/Sahelian
+REG_284,Sudan,Khartoum,Sudan | Khartoum,Arid/Sahelian
+REG_285,Sudan,North Darfur,Sudan | North Darfur,Arid/Sahelian
+REG_286,Sudan,North Kordofan,Sudan | North Kordofan,Arid/Sahelian
+REG_287,Sudan,Northern,Sudan | Northern,Arid/Sahelian
+REG_288,Sudan,Red Sea,Sudan | Red Sea,Arid/Sahelian
+REG_289,Sudan,River Nile,Sudan | River Nile,Arid/Sahelian
+REG_290,Sudan,Sennar,Sudan | Sennar,Arid/Sahelian
+REG_291,Sudan,South Darfur,Sudan | South Darfur,Arid/Sahelian
+REG_292,Sudan,South Kordofan,Sudan | South Kordofan,Arid/Sahelian
+REG_293,Sudan,West Darfur,Sudan | West Darfur,Arid/Sahelian
+REG_294,Sudan,West Kordofan,Sudan | West Kordofan,Arid/Sahelian
+REG_295,Sudan,White Nile,Sudan | White Nile,Arid/Sahelian
+REG_296,Tanzania,Arusha,Tanzania | Arusha,Transitional/Highland
+REG_297,Tanzania,Dar-es-salaam,Tanzania | Dar-es-salaam,Transitional/Highland
+REG_298,Tanzania,Dodoma,Tanzania | Dodoma,Transitional/Highland
+REG_299,Tanzania,Geita,Tanzania | Geita,Transitional/Highland
+REG_300,Tanzania,Iringa,Tanzania | Iringa,Transitional/Highland
+REG_301,Tanzania,Kagera,Tanzania | Kagera,Transitional/Highland
+REG_302,Tanzania,Kaskazini Pemba,Tanzania | Kaskazini Pemba,Transitional/Highland
+REG_303,Tanzania,Kaskazini Unguja,Tanzania | Kaskazini Unguja,Transitional/Highland
+REG_304,Tanzania,Katavi,Tanzania | Katavi,Transitional/Highland
+REG_305,Tanzania,Kigoma,Tanzania | Kigoma,Transitional/Highland
+REG_306,Tanzania,Kilimanjaro,Tanzania | Kilimanjaro,Transitional/Highland
+REG_307,Tanzania,Kusini Pemba,Tanzania | Kusini Pemba,Transitional/Highland
+REG_308,Tanzania,Kusini Unguja,Tanzania | Kusini Unguja,Transitional/Highland
+REG_309,Tanzania,Lindi,Tanzania | Lindi,Transitional/Highland
+REG_310,Tanzania,Manyara,Tanzania | Manyara,Transitional/Highland
+REG_311,Tanzania,Mara,Tanzania | Mara,Transitional/Highland
+REG_312,Tanzania,Mbeya,Tanzania | Mbeya,Transitional/Highland
+REG_313,Tanzania,Mjini Magharibi,Tanzania | Mjini Magharibi,Transitional/Highland
+REG_314,Tanzania,Morogoro,Tanzania | Morogoro,Transitional/Highland
+REG_315,Tanzania,Mtwara,Tanzania | Mtwara,Transitional/Highland
+REG_316,Tanzania,Mwanza,Tanzania | Mwanza,Transitional/Highland
+REG_317,Tanzania,Njombe,Tanzania | Njombe,Transitional/Highland
+REG_318,Tanzania,Pwani,Tanzania | Pwani,Transitional/Highland
+REG_319,Tanzania,Rukwa,Tanzania | Rukwa,Transitional/Highland
+REG_320,Tanzania,Ruvuma,Tanzania | Ruvuma,Transitional/Highland
+REG_321,Tanzania,Shinyanga,Tanzania | Shinyanga,Transitional/Highland
+REG_322,Tanzania,Simiyu,Tanzania | Simiyu,Transitional/Highland
+REG_323,Tanzania,Singida,Tanzania | Singida,Transitional/Highland
+REG_324,Tanzania,Songwe,Tanzania | Songwe,Transitional/Highland
+REG_325,Tanzania,Tabora,Tanzania | Tabora,Transitional/Highland
+REG_326,Tanzania,Tanga,Tanzania | Tanga,Transitional/Highland
+REG_327,Uganda,Central,Uganda | Central,Transitional/Highland
+REG_328,Uganda,Eastern,Uganda | Eastern,Transitional/Highland
+REG_329,Uganda,Northern,Uganda | Northern,Transitional/Highland
+REG_330,Uganda,Western,Uganda | Western,Transitional/Highland
+REG_331,Zambia,Central,Zambia | Central,Tropical/Humid
+REG_332,Zambia,Copperbelt,Zambia | Copperbelt,Tropical/Humid
+REG_333,Zambia,Eastern,Zambia | Eastern,Tropical/Humid
+REG_334,Zambia,Luapula,Zambia | Luapula,Tropical/Humid
+REG_335,Zambia,Lusaka,Zambia | Lusaka,Tropical/Humid
+REG_336,Zambia,Muchinga,Zambia | Muchinga,Tropical/Humid
+REG_337,Zambia,North-Western,Zambia | North-Western,Tropical/Humid
+REG_338,Zambia,Northern,Zambia | Northern,Tropical/Humid
+REG_339,Zambia,Southern,Zambia | Southern,Tropical/Humid
+REG_340,Zambia,Western,Zambia | Western,Tropical/Humid
