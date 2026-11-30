@@ -18,6 +18,7 @@ This directory contains the training, validation, and out-of-sample inference sc
   - `07-GRU.py` & `07-GRUdesnormalization.py`: Gated Recurrent Unit network (`32` hidden units) and inverse standardization.
   - `19-LSTM.py`: Long Short-Term Memory network (`32` hidden units) with explicit cell-state gating.
   - `19b-ClimateForced_Sequence_Models.py`: Evaluates GRU, LSTM, and Temporal Transformer under the climate-forced projection scenario (combining the 5-year historical window $t-5$ to $t-1$ with target-year climate covariates $T_t, P_t, H_t$).
+  -  `19c-Sequence_Collinearity_Ablation.py`: Evaluates a feature-redundancy ablation on sequential models (LSTM and GRU) over 2021–2024 ($1{,}360$ test observations), contrasting the parity $F=5$ tensor (including per-step `precip_lag1`) against a non-redundant $F=4$ tensor (omitting `precip_lag1`) alongside PDP profile stability.
   - `20-TemporalTransformer.py`: Multi-head self-attention Temporal Transformer (`num_heads=2`, `key_dim=32`).
 
 ## Diagnostics & Error Decomposition
