@@ -5,6 +5,8 @@ This directory contains the training, validation, and out-of-sample inference sc
 ## Candidate Architectures
 - **Localized Univariate Baseline:**
   - `14-ARIMA.py`: Region-specific $\text{ARIMA}(1,1,0)$ models fitted independently per `admin1` trajectory.
+  - `14b-ARIMA_Diagnostics_AutoOrder.py`: Audits MLE convergence vs. persistence fallback rates across all $340$ regions and benchmarks against AIC-selected Auto-ARIMA and damped Exponential Smoothing (ETS).
+
 - **Statistical & Hierarchical Panel Models:**
   - `15-GAM.py`: Generalized Additive Models (`pygam.LinearGAM`) with penalized cubic splines across all five predictors.
   - `16-MixedEffects.py`: Linear Mixed-Effects panel regression (`statsmodels`) with region-specific random intercepts.
