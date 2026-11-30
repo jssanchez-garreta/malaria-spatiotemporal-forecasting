@@ -15,6 +15,7 @@ This directory contains the training, validation, and out-of-sample inference sc
 - **Deep Sequential Architectures ($T = 5$ context window):**
   - `07-GRU.py` & `07-GRUdesnormalization.py`: Gated Recurrent Unit network (`32` hidden units) and inverse standardization.
   - `19-LSTM.py`: Long Short-Term Memory network (`32` hidden units) with explicit cell-state gating.
+  - `19b-ClimateForced_Sequence_Models.py`: Evaluates GRU, LSTM, and Temporal Transformer under the climate-forced projection scenario (combining the 5-year historical window $t-5$ to $t-1$ with target-year climate covariates $T_t, P_t, H_t$).
   - `20-TemporalTransformer.py`: Multi-head self-attention Temporal Transformer (`num_heads=2`, `key_dim=32`).
 
 ## Diagnostics & Error Decomposition
